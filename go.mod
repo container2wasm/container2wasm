@@ -3,7 +3,7 @@ module github.com/container2wasm/container2wasm
 go 1.26.6
 
 require (
-	github.com/containerd/containerd/v2 v2.4.3
+	github.com/containerd/containerd/v2 v2.4.4
 	github.com/containerd/platforms v1.0.0-rc.5
 	github.com/containers/gvisor-tap-vsock v0.9.0
 	github.com/moby/sys/user v0.5.1
